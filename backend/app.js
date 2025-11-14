@@ -1,4 +1,4 @@
-//try2
+//after add codeql
 require('dotenv').config(); 
 const mysql = require('mysql');
 const connection = mysql.createConnection({

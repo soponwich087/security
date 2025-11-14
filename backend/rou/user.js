@@ -1,4 +1,4 @@
-//try2
+//after add codeql
 function getUser(db, name) {
   const query = "SELECT * FROM users WHERE name = ?"; 
 
